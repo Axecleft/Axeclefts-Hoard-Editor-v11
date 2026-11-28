@@ -35,6 +35,10 @@ Four guided tours of the Hoards tab (GM only): **Hoards** (making, loading, savi
 
 Changelog:
 
+v1.11.0.5 (Foundry 11; the same as v1.14.0.5):
+
+- Ships Axecleft's Tools 9.75: no more `InteractionLayer` deprecation warning at Foundry startup. Reported by Gilgalad.
+
 v1.11.0.4 (Foundry 11; the same as v1.14.0.4):
 
 - **One link installs the whole suite.** Every Axecleft module now recommends all the others (Gemstones, Armory, Curios, Traps, Adventurers and Minions, Hoard Editor, Printable Sheets, VooDoo and the Tools Suite manager), so installing any one of them offers to install the rest.
