@@ -17,7 +17,7 @@ const TAB_ID = `t-${MOD}-hoards`;
 const T = () => globalThis.AxecleftTreasure;
 const A = () => globalThis.AxecleftTools;
 const fmt = (s, d) => (d ? String(s).replace(/\{(\w+)\}/g, (m, k) => (d[k] ?? m)) : String(s));
-const t = (s, d) => A()?.t?.(s, d) ?? fmt(s, d);
+const t = (s, d) => A()?.t?.(s, d, import.meta.url) ?? fmt(s, d);
 const esc = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const H = (s, d) => esc(t(s, d));
 const num = (n) => { const l = A()?.i18n?.lang; return Number(n).toLocaleString(l && l !== "en" ? l : "en-US", { maximumFractionDigits: 2 }); };
