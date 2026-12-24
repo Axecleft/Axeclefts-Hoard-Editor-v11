@@ -1,4 +1,7 @@
 # Axecleft's Hoard Editor
+
+> **Maintenance only:** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features. New development happens in the Foundry v14 / D35E 3.2 version.
+
 Build, save and edit treasure hoards for the D35E (D&D 3.5) system in Foundry VTT.
 
 A hoard is a chest your players can loot. Each one is an NPC actor in the **Hoards** folder, opened on D35E's loot sheet, with a random chest picture (from Foundry's own icons) as its portrait and token. Place it on a scene like any actor.
@@ -34,6 +37,10 @@ Four guided tours of the Hoards tab (GM only): **Hoards** (making, loading, savi
 - Patreon: [Axecleft](https://www.patreon.com/Axecleft) — the modules are free; patrons get new releases two weeks early.
 
 Changelog:
+
+v1.11.0.7:
+
+- **Maintenance only.** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features; new development happens in the Foundry v14 / D35E 3.2 version.
 
 v1.11.0.5 (Foundry 11; the same as v1.14.0.5):
 
